@@ -1,3 +1,6 @@
+git config --global user.name 4JN24CS074
+git config --global user.email likithagadade2006@gmail.com
+
 git init
 
 git add 1.c
@@ -24,3 +27,4 @@ git switch master
 
 git cherry-pick 356d
 git cherry-pick 0677^..2181
+
